@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFFAN ADIL // Master Plan 2.4 Command Center</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            bg: '#05070c',
+                            card: '#0c0f17',
+                            cardHover: '#121724',
+                            border: '#1e293b',
+                            accent: '#10b981', // Emerald
+                            accent2: '#f59e0b', // Amber
+                            neon: '#3b82f6', // Cyan/Blue
+                            textMuted: '#94a3b8'
+                        }
+                    },
+                    fontFamily: {
+                        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-slate-100 min-h-screen selection:bg-emerald-500/30 selection:text-emerald-400">
+
+    <!-- TOP HEADER / HUD -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-brand-border px-4 py-3 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="h-3 w-3 rounded-full bg-brand-accent animate-pulse"></div>
+                <div>
+                    <h1 class="text-sm font-bold tracking-widest text-slate-200 code-font">AFFAN_ADIL.SYS [V2.4]</h1>
+                    <p class="text-xs text-brand-textMuted tracking-tight">PM SHRI JAWAHAR NAVODAYA VIDYALAYA // CL-8</p>
+                </div>
+            </div>
+            
+            <nav class="flex items-center gap-1 text-xs code-font overflow-x-auto max-w-full pb-1 sm:pb-0">
+                <a href="#identity" class="px-3 py-1.5 rounded text-brand-textMuted hover:text-emerald-400 hover:bg-slate-900 transition-all duration-200">01.IDENTITY</a>
+                <a href="#skills" class="px-3 py-1.5 rounded text-brand-textMuted hover:text-emerald-400 hover:bg-slate-900 transition-all duration-200">02.ENGINEERING</a>
+                <a href="#team" class="px-3 py-1.5 rounded text-brand-textMuted hover:text-emerald-400 hover:bg-slate-900 transition-all duration-200">03.SYNDICATE</a>
+                <a href="#dual-track" class="px-3 py-1.5 rounded text-brand-textMuted hover:text-emerald-400 hover:bg-slate-900 transition-all duration-200">04.STRATEGY</a>
+                <a href="#roadmap" class="px-3 py-1.5 rounded text-brand-textMuted hover:text-emerald-400 hover:bg-slate-900 transition-all duration-200">05.ROADMAP</a>
+                <a href="#sandbox" class="px-3 py-1.5 bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded hover:bg-emerald-500/20 transition-all duration-200">06.SANDBOX</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT WRAPPER -->
+    <main class="max-w-7xl mx-auto px-4 py-8 md:px-8 space-y-16">
+
+        <!-- HERO SECTION (THE CONTROL DECK) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch pt-4">
+            
+            <!-- Left Command Deck Card -->
+            <div class="lg:col-span-7 flex flex-col justify-between p-6 md:p-8 rounded-2xl border border-brand-border bg-gradient-to-br from-brand-card to-slate-950 shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-emerald-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-indigo-500/5 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <div>
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-emerald-500/30 bg-emerald-950/20 text-emerald-400 text-xs font-semibold code-font mb-6">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        SYSTEM ACTIVE: ACTIVE LEARNER & BUILDER
+                    </div>
+                    
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight text-white mb-4">
+                        Building systems, mastering science, executing the future.
+                    </h1>
+                    <p class="text-slate-400 text-base md:text-lg leading-relaxed max-w-xl mb-8">
+                        I am <span class="text-slate-200 font-bold">Affan Adil</span>. At 14, I reject passive learning. I design real software solutions, lead a focused core team, and engineer strategic pathways towards scientific polymathy and industrial entrepreneurship.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6 border-t border-brand-border/60">
+                    <div>
+                        <div class="text-xs text-brand-textMuted code-font">AGE / GRADE</div>
+                        <div class="text-base font-bold text-slate-100">14 Years / Cl-8</div>
+                    </div>
+                    <div>
+                        <div class="text-xs text-brand-textMuted code-font">REGION</div>
+                        <div class="text-base font-bold text-slate-100">India (West Bengal)</div>
+                    </div>
+                    <div>
+                        <div class="text-xs text-brand-textMuted code-font">SCHOOL</div>
+                        <div class="text-base font-bold text-slate-100">PM Shri JNV</div>
+                    </div>
+                    <div>
+                        <div class="text-xs text-brand-textMuted code-font">ARCHETYPE</div>
+                        <div class="text-base font-bold text-emerald-400 code-font">Polymath</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Terminal Interface (Realtime Blueprint Reader) -->
+            <div class="lg:col-span-5 flex flex-col rounded-2xl border border-brand-border bg-black/90 shadow-2xl relative overflow-hidden">
+                <div class="flex items-center justify-between px-4 py-3 border-b border-brand-border bg-slate-900/60">
+                    <div class="flex items-center gap-1.5">
+                        <div class="w-3 h-3 rounded-full bg-rose-500/80"></div>
+                        <div class="w-3 h-3 rounded-full bg-amber-500/80"></div>
+                        <div class="w-3 h-3 rounded-full bg-emerald-500/80"></div>
+                    </div>
+                    <span class="text-xs text-brand-textMuted code-font">blueprint_reader.py</span>
+                    <div class="w-4"></div>
+                </div>
+                
+                <div class="p-5 code-font text-xs md:text-sm text-slate-300 flex-1 space-y-4 terminal-scroll overflow-y-auto max-h-[350px]">
+                    <div class="text-brand-textMuted"># Initializing Master Plan 2.4 Profile Initialization...</div>
+                    <div class="flex items-start gap-2">
+                        <span class="text-emerald-400 font-bold">&gt;</span>
+                        <span>import identity, technology, future_ventures</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="text-emerald-400 font-bold">&gt;</span>
+                        <span>identity.get_profile()</span>
+                    </div>
+                    <div class="bg-slate-900/40 p-3 rounded border border-brand-border/40 text-slate-400 space-y-1">
+                        <div><strong class="text-slate-200">Ambition:</strong> Build highly efficient regional supply chain businesses.</div>
+                        <div><strong class="text-slate-200">Philosophy:</strong> AI accelerates, but human intelligence drives architecture.</div>
+                        <div><strong class="text-slate-200">Risk Model:</strong> Calculated action, system-focused, disciplined execution.</div>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <span class="text-emerald-400 font-bold">&gt;</span>
+                        <span>future_ventures.list_phases()</span>
+                    </div>
+                    <div class="text-amber-400">
+                        ['BurstBamb (Bamboo)', 'Eco Bricks', 'Fish Feed', 'Jute Processing', 'Global Export Syndicate']
+                    </div>
+                    <div class="flex items-start gap-2 animate-pulse">
+                        <span class="text-emerald-400 font-bold">&gt;</span>
+                        <span class="w-2 h-4 bg-emerald-400"></span>
+                    </div>
+                </div>
+                <div class="px-4 py-2 border-t border-brand-border/40 bg-slate-950 text-xxs text-brand-textMuted flex justify-between">
+                    <span>SYS_LOAD: 100%</span>
+                    <span>TARGET: ₹3,000,000 BY GRADUATION</span>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- SECTION 1: IDENTITY & PSYCHOLOGY -->
+        <section id="identity" class="space-y-6">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">01. IDENTITY & SYSTEM MINDSET</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">MINDSET_ENGINE</span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Pillar 1: Deep & Logical -->
+                <div class="group p-6 rounded-xl border border-brand-border bg-brand-card hover:border-emerald-500/40 transition-all duration-300">
+                    <div class="h-10 w-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-4 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 .364l-.707 .707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-200 mb-2">Deep Thinking & Logic</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        I value rigorous, logical learning structures. When learning programming, business patterns, or sciences, I drill down to first principles.
+                    </p>
+                </div>
+
+                <!-- Pillar 2: Ambitious System Builder -->
+                <div class="group p-6 rounded-xl border border-brand-border bg-brand-card hover:border-emerald-500/40 transition-all duration-300">
+                    <div class="h-10 w-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-4 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-200 mb-2">System Orientation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Instead of treating items as isolated actions, I analyze how software modules, teams, and manufacturing elements integrate together into scalable engines.
+                    </p>
+                </div>
+
+                <!-- Pillar 3: Calculated Risk & Discipline -->
+                <div class="group p-6 rounded-xl border border-brand-border bg-brand-card hover:border-emerald-500/40 transition-all duration-300">
+                    <div class="h-10 w-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-4 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-200 mb-2">Extreme Discipline</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        True outcomes are generated by absolute consistency rather than short bursts of motivation. Risk is managed by testing assumptions cleanly.
+                    </p>
+                </div>
+
+                <!-- Pillar 4: The Polymath Target -->
+                <div class="group p-6 rounded-xl border border-brand-border bg-brand-card hover:border-emerald-500/40 transition-all duration-300">
+                    <div class="h-10 w-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-4 group-hover:scale-110 transition-transform">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                        </svg>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-200 mb-2">Modern Polymathy</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        I aim to deeply bridge Computer Science, Industrial Physics, Advanced Mathematics, Strategic Economics, and Practical Design.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 2: TECHNOLOGY & AI PHILOSOPHY -->
+        <section id="skills" class="space-y-8">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">02. TECHNOLOGY STACK & PIPELINE</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">STACK_ARCHITECTURE</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Completed Stack -->
+                <div class="p-6 rounded-xl border border-brand-border bg-brand-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-bold text-slate-200">Completed Base</h3>
+                            <span class="text-xs code-font text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">Production-Ready</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-6">Solidified core web protocols, responsive layouts, and logic orchestration.</p>
+                        
+                        <div class="space-y-4">
+                            <!-- HTML -->
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="code-font text-slate-300">HTML5 Semantic Structures</span>
+                                    <span class="text-emerald-400">100%</span>
+                                </div>
+                                <div class="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                                    <div class="h-full bg-emerald-500 rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <!-- CSS -->
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="code-font text-slate-300">CSS3 Grid / Flex / Tailwind Layouts</span>
+                                    <span class="text-emerald-400">100%</span>
+                                </div>
+                                <div class="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                                    <div class="h-full bg-emerald-500 rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                            <!-- JS -->
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="code-font text-slate-300">ES6 JavaScript (DOM, Async Logic)</span>
+                                    <span class="text-emerald-400">100%</span>
+                                </div>
+                                <div class="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                                    <div class="h-full bg-emerald-500 rounded-full" style="width: 100%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-border/40 text-xs text-brand-textMuted flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        Fully verified on mock real-world templates.
+                    </div>
+                </div>
+
+                <!-- Active Sprint -->
+                <div class="p-6 rounded-xl border border-indigo-500/30 bg-brand-card/90 flex flex-col justify-between relative">
+                    <div class="absolute top-0 right-4 -translate-y-1/2 px-2 py-0.5 text-[10px] code-font font-bold tracking-widest bg-indigo-500 text-white rounded">ACTIVE TRACK</div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-lg font-bold text-indigo-400">Active Engineering</h3>
+                            <span class="text-xs code-font text-indigo-400 px-2 py-0.5 rounded bg-indigo-500/10 border border-indigo-500/20">Learning</span>
+                        </div>
+                        <p class="text-slate-400 text-sm mb-6">Transitioning from frontend developer to structured, server-side engineer.</p>
+                        
+                        <div class="space-y-4">
+                            <!-- Full Stack -->
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="code-font text-slate-300">Full Stack System Integration</span>
+                                    <span class="text-indigo-400">65%</span>
+                                </div>
+                                <div class="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                                    <div class="h-full bg-indigo-500 rounded-full animate-pulse" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <!-- Python Backend -->
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="code-font text-slate-300">Python OOP & Backend Dev</span>
+                                    <span class="text-indigo-400">75%</span>
+                                </div>
+                                <div class="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                                    <div class="h-full bg-indigo-500 rounded-full animate-pulse" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <!-- Data Persistence -->
+                            <div>
+                                <div class="flex justify-between text-xs font-semibold mb-1">
+                                    <span class="code-font text-slate-300">Flat-File JSON DB Structures</span>
+                                    <span class="text-indigo-400">80%</span>
+                                </div>
+                                <div class="h-1.5 w-full bg-slate-900 rounded-full overflow-hidden">
+                                    <div class="h-full bg-indigo-500 rounded-full animate-pulse" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-border/40 text-xs text-brand-textMuted flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                        Building real utility apps to prove conceptual mastery.
+                    </div>
+                </div>
+
+                <!-- AI Integration Philosophy -->
+                <div class="p-6 rounded-xl border border-brand-border bg-gradient-to-br from-brand-card to-slate-950 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-200 mb-3">AI Copilot Philosophy</h3>
+                        <div class="p-4 rounded-lg bg-slate-900/60 border border-brand-border/60 mb-4">
+                            <p class="text-xs text-emerald-400 font-bold code-font mb-2">&gt; ACCELERATOR, NOT A CRUTCH</p>
+                            <p class="text-slate-300 text-sm italic leading-relaxed">
+                                "I use AI as a catalyst and code reviewer. My priority is understanding first principles, algorithmic logic, and structural dependencies, never blindly executing generated lines of code."
+                            </p>
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex items-center gap-2 text-xs text-slate-400">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div>
+                            <span>Architect first, generate second</span>
+                        </div>
+                        <div class="flex items-center gap-2 text-xs text-slate-400">
+                            <div class="w-1.5 h-1.5 rounded-full bg-emerald-400"></div>
+                            <span>Always demand mathematical and structural explanations</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 3: THE SYNDICATE (TEAM SYSTEM) -->
+        <section id="team" class="space-y-6">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">03. THE CORE SYNDICATE</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">HUMAN_NETWORK</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Core Team Roles -->
+                <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Affan Card -->
+                    <div class="p-6 rounded-xl border border-emerald-500/20 bg-emerald-950/5 relative overflow-hidden">
+                        <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-emerald-500/5 rounded-full"></div>
+                        <span class="text-[10px] code-font text-emerald-400 font-bold tracking-widest block mb-1">TEAM LEADER</span>
+                        <h3 class="text-xl font-bold text-slate-200">AFFAN ADIL</h3>
+                        <div class="text-xs text-slate-400 code-font mb-4">Lead Developer & Planner</div>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Oversees full-stack system structures, implements robust programming logic, and handles high-level venture roadmaps.
+                        </p>
+                    </div>
+
+                    <!-- Swarup Card -->
+                    <div class="p-6 rounded-xl border border-brand-border bg-brand-card hover:border-indigo-500/30 transition-all duration-300 relative overflow-hidden">
+                        <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-indigo-500/5 rounded-full"></div>
+                        <span class="text-[10px] code-font text-indigo-400 font-bold tracking-widest block mb-1">CREATIVE LEAD</span>
+                        <h3 class="text-xl font-bold text-slate-200">SWARUP</h3>
+                        <div class="text-xs text-slate-400 code-font mb-4">Graphics & Canva Design</div>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Owns branding assets, visual flow layouts, social system media graphics, and strategic interface blueprints.
+                        </p>
+                    </div>
+
+                    <!-- Lisan Card -->
+                    <div class="p-6 rounded-xl border border-brand-border bg-brand-card hover:border-amber-500/30 transition-all duration-300 relative overflow-hidden">
+                        <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-amber-500/5 rounded-full"></div>
+                        <span class="text-[10px] code-font text-brand-accent2 font-bold tracking-widest block mb-1">MEDIA ENGINE</span>
+                        <h3 class="text-xl font-bold text-slate-200">LISAN</h3>
+                        <div class="text-xs text-slate-400 code-font mb-4">Animation & Video Media</div>
+                        <p class="text-slate-400 text-xs leading-relaxed">
+                            Develops dynamic media animations, motion system graphics, explainer video structures, and engaging business media hooks.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Treaty & Execution Timeline -->
+                <div class="p-6 rounded-xl border border-brand-border bg-gradient-to-b from-brand-card to-slate-950 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-200 mb-3">Core Treaty Protocol</h3>
+                        <p class="text-slate-400 text-xs leading-relaxed mb-4">
+                            We are currently operating under a rigorous skills-first mandate, optimizing our capacity before engaging the commercial market.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="p-1 rounded bg-emerald-500/10 text-emerald-400 text-xs font-bold code-font mt-0.5">C8</div>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-200">Class 8: Tactical Development</h4>
+                                    <p class="text-[11px] text-slate-400">Deep core research, skill integration, database building, internal projects.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="p-1 rounded bg-indigo-500/10 text-indigo-400 text-xs font-bold code-font mt-0.5">C9</div>
+                                <div>
+                                    <h4 class="text-xs font-bold text-slate-200">Class 9: Commercial Deployment</h4>
+                                    <p class="text-[11px] text-slate-400">Launch premium regional freelancing models, secure clients, assemble portfolios.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4 pt-4 border-t border-brand-border/40 text-xxs text-brand-textMuted flex justify-between">
+                        <span>ESTABLISHED: Q3-C8</span>
+                        <span>STATUS: IN TRAINING</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 4: THE DUAL-TRACK BLUEPRINT -->
+        <section id="dual-track" class="space-y-6">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">04. THE DUAL-TRACK STRATEGY</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">STRATEGIC_BALANCE</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Academics & JEE Core -->
+                <div class="p-6 md:p-8 rounded-xl border border-brand-border bg-brand-card flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-xl font-bold text-slate-200">Track 1: Academic Engine & Science</h3>
+                            <span class="text-xs code-font text-brand-accent2 px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">Class 8 - 12 Target</span>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            Academics are not alternative paths; they are foundational pipelines for logical maturity, advanced mathematics, and systematic physics necessary for high-level engineering.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <div class="p-3 bg-slate-900/60 rounded border border-brand-border flex items-center justify-between">
+                                <span class="text-xs font-semibold text-slate-200">Physics & Mechanics Mastery</span>
+                                <span class="text-xs text-brand-accent2 code-font">JNV Core Standards</span>
+                            </div>
+                            <div class="p-3 bg-slate-900/60 rounded border border-brand-border flex items-center justify-between">
+                                <span class="text-xs font-semibold text-slate-200">Advanced Mathematics & Calculus prep</span>
+                                <span class="text-xs text-brand-accent2 code-font">JEE Foundation</span>
+                            </div>
+                            <div class="p-3 bg-slate-900/60 rounded border border-brand-border flex items-center justify-between">
+                                <span class="text-xs font-semibold text-slate-200">School State Migration Plan</span>
+                                <span class="text-xs text-brand-accent2 code-font">Possible Class 9 shift</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 pt-4 border-t border-brand-border/40 text-xs text-brand-textMuted">
+                        Targeting balanced, systematic schedules rather than binary trade-offs.
+                    </div>
+                </div>
+
+                <!-- Financial Growth & Vision -->
+                <div class="p-6 md:p-8 rounded-xl border border-brand-border bg-gradient-to-br from-brand-card to-slate-950 flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-emerald-500/5 rounded-full blur-2xl"></div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <h3 class="text-xl font-bold text-emerald-400">Track 2: Income Vision</h3>
+                            <span class="text-xs code-font text-emerald-400 px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">Class 12 Goal</span>
+                        </div>
+                        <p class="text-slate-400 text-sm leading-relaxed mb-6">
+                            A clear, multi-year progression built to accumulate target development capital of <span class="text-slate-100 font-bold">₹30 Lakhs (₹3,000,000)</span> before Class 12 completion.
+                        </p>
+                        
+                        <div class="space-y-4">
+                            <!-- Milestone Calculator Preview -->
+                            <div class="p-4 bg-slate-900/50 rounded-lg border border-brand-border/80">
+                                <div class="flex justify-between items-center mb-3">
+                                    <span class="text-xs text-brand-textMuted code-font">Compound Growth Blueprint:</span>
+                                    <span class="text-xs text-emerald-400 font-bold code-font">Target: ₹30L</span>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2 text-center">
+                                    <div class="p-2 bg-slate-950 rounded border border-brand-border/40">
+                                        <div class="text-[10px] text-brand-textMuted code-font">CLASS 8-9</div>
+                                        <div class="text-xs font-bold text-slate-300">Skills & Portfolios</div>
+                                    </div>
+                                    <div class="p-2 bg-slate-950 rounded border border-brand-border/40">
+                                        <div class="text-[10px] text-brand-textMuted code-font">CLASS 9-10</div>
+                                        <div class="text-xs font-bold text-slate-300">Freelance Capital</div>
+                                    </div>
+                                    <div class="p-2 bg-slate-950 rounded border border-brand-border/40">
+                                        <div class="text-[10px] text-brand-textMuted code-font">CLASS 11-12</div>
+                                        <div class="text-xs font-bold text-slate-300">SME Operations</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 pt-4 border-t border-brand-border/40 text-xs text-brand-textMuted">
+                        Understanding long-term equity growth vs simple short-term gig economy.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 5: THE INDUSTRIAL TIMELINE (5 PHASES) -->
+        <section id="roadmap" class="space-y-8">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">05. INDUSTRIAL EMPIRE ROADMAP</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">ROADMAP_SIMULATION</span>
+            </div>
+
+            <p class="text-slate-400 text-sm max-w-2xl">
+                I do not just want digital code; I intend to build tangible regional businesses. Click each phase to analyze the challenges, engineering factors, logistics, and structured AI advices.
+            </p>
+
+            <!-- Roadmap Selection HUD -->
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
+                <button onclick="selectPhase(1)" id="btn-p1" class="phase-btn p-3 rounded-lg border text-xs code-font text-left transition-all duration-200 border-emerald-500 bg-emerald-500/10 text-emerald-400 font-bold">
+                    PHASE 1: BURSTBAMB
+                </button>
+                <button onclick="selectPhase(2)" id="btn-p2" class="phase-btn p-3 rounded-lg border text-xs code-font text-left transition-all duration-200 border-brand-border bg-brand-card text-brand-textMuted hover:border-slate-700">
+                    PHASE 2: ECO BRICKS
+                </button>
+                <button onclick="selectPhase(3)" id="btn-p3" class="phase-btn p-3 rounded-lg border text-xs code-font text-left transition-all duration-200 border-brand-border bg-brand-card text-brand-textMuted hover:border-slate-700">
+                    PHASE 3: FISH FEED
+                </button>
+                <button onclick="selectPhase(4)" id="btn-p4" class="phase-btn p-3 rounded-lg border text-xs code-font text-left transition-all duration-200 border-brand-border bg-brand-card text-brand-textMuted hover:border-slate-700">
+                    PHASE 4: JUTE IND.
+                </button>
+                <button onclick="selectPhase(5)" id="btn-p5" class="phase-btn p-3 rounded-lg border text-xs code-font text-left transition-all duration-200 border-brand-border bg-brand-card text-brand-textMuted hover:border-slate-700 col-span-2 md:col-span-1">
+                    PHASE 5: EXPORTS
+                </button>
+            </div>
+
+            <!-- Dynamic Phase Information Board -->
+            <div class="p-6 md:p-8 rounded-2xl border border-brand-border bg-brand-card relative overflow-hidden transition-all duration-300 min-h-[300px] flex flex-col justify-between">
+                
+                <div class="absolute top-0 right-0 px-4 py-2 border-b border-l border-brand-border bg-slate-900 text-[10px] code-font text-emerald-400 font-bold uppercase tracking-widest" id="phase-badge">
+                    PHASE 01: SYSTEM ACTIVE
+                </div>
+
+                <div class="space-y-6" id="phase-content-panel">
+                    <!-- Dynamic content will inject here -->
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 6: INTERACTIVE TACTICAL PLAN BUILDER (SANDBOX) -->
+        <section id="sandbox" class="space-y-6">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">06. THE TACTICAL PLAN BUILDER</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">EXECUTION_ENGINE</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                
+                <!-- Inputs and setup panel -->
+                <div class="lg:col-span-5 p-6 rounded-xl border border-brand-border bg-brand-card space-y-6">
+                    <div>
+                        <h3 class="text-lg font-bold text-slate-200 mb-2">Sandbox Settings</h3>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">
+                            Generate detailed execution models by selecting a focus. The planner produces systemic breakdowns with technical guidelines, business paths, and cold criticisms.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 code-font mb-2">CHOOSE STRATEGIC FOCUS:</label>
+                            <select id="sandbox-focus" class="w-full bg-slate-950 border border-brand-border rounded-lg p-3 text-sm text-slate-200 focus:outline-none focus:border-emerald-500 code-font">
+                                <option value="backend">Backend Development: Python & Flat-file JSON DBs</option>
+                                <option value="freelancing">Class 9 Launch: Premium Freelancing Acquisition</option>
+                                <option value="burstbamb">Phase 1 Logistics: BurstBamb Supply Chain</option>
+                                <option value="academics">Dual Track Balance: Academic JEE Prep & Dev Coding</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 code-font mb-2">TIME ALLOCATION RATIO:</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="setRatio('academic')" id="ratio-academic" class="ratio-btn px-3 py-2 rounded border border-brand-border bg-slate-950 text-xs text-slate-300 hover:border-emerald-500/50">
+                                    70% Study / 30% Tech
+                                </button>
+                                <button onclick="setRatio('balanced')" id="ratio-balanced" class="ratio-btn px-3 py-2 rounded border border-emerald-500 bg-emerald-500/10 text-xs text-emerald-400 font-bold">
+                                    50% Study / 50% Tech
+                                </button>
+                                <button onclick="setRatio('sprint')" id="ratio-sprint" class="ratio-btn px-3 py-2 rounded border border-brand-border bg-slate-950 text-xs text-slate-300 hover:border-emerald-500/50">
+                                    30% Study / 70% Tech
+                                </button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 code-font mb-2">AI ASSISTANCE INTENSITY:</label>
+                            <div class="flex items-center gap-4 bg-slate-950 p-3 rounded-lg border border-brand-border">
+                                <input type="range" id="ai-intensity" min="1" max="3" value="1" class="w-full accent-emerald-500">
+                                <span class="text-xs text-emerald-400 font-bold code-font shrink-0" id="ai-intensity-label">Low (Accelerator Only)</span>
+                            </div>
+                            <span class="text-[10px] text-brand-textMuted mt-1 block">Low means you write 90% logic manually, AI only critiques architectural diagrams.</span>
+                        </div>
+                    </div>
+
+                    <button onclick="generatePlan()" class="w-full py-3 bg-emerald-500 hover:bg-emerald-600 active:translate-y-0.5 text-black font-bold rounded-lg text-sm transition-all duration-150 flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M11.3 1.046A1 1 0 0112 2v5h4a1 1 0 01.82 1.573l-7 10A1 1 0 018 18v-5H4a1 1 0 01-.82-1.573l7-10a1 1 0 011.12-.38z" clip-rule="evenodd" />
+                        </svg>
+                        BUILD TACTICAL ROADMAP
+                    </button>
+                </div>
+
+                <!-- Outputs and terminal visualizer -->
+                <div class="lg:col-span-7 flex flex-col rounded-xl border border-brand-border bg-black relative overflow-hidden min-h-[400px]">
+                    <div class="flex items-center justify-between px-4 py-3 border-b border-brand-border bg-slate-900/40">
+                        <span class="text-xs text-slate-400 code-font font-bold">TACTICAL_COMPILER_OUTPUT.TXT</span>
+                        <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400 text-[10px] code-font">BUILD READY</span>
+                    </div>
+
+                    <div class="p-6 space-y-6 flex-1 overflow-y-auto" id="compiler-output">
+                        <!-- Default terminal instructions -->
+                        <div class="space-y-4 code-font text-slate-400 text-sm">
+                            <p class="text-emerald-400 font-bold">&gt;&gt; SYSTEM IS READY FOR GENERATION.</p>
+                            <p>Configure your Focus and parameters in the panel, then press the "BUILD TACTICAL ROADMAP" button.</p>
+                            <p>This engine generates rigorous blueprints reflecting raw reality and structural engineering without sugarcoated metrics.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- KNOWLEDGE DOMAIN POLYMATH GRID -->
+        <section class="space-y-6">
+            <div class="flex items-center gap-4">
+                <h2 class="text-2xl font-extrabold text-slate-100 tracking-tight">07. TARGET KNOWLEDGE DOMAINS</h2>
+                <div class="h-px bg-slate-800 flex-1"></div>
+                <span class="text-xs text-brand-textMuted code-font">POLYMATHIC_INDEX</span>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- CS & AI -->
+                <div class="p-4 rounded-lg bg-slate-950 border border-brand-border flex items-center gap-3">
+                    <div class="w-2 h-2 rounded-full bg-emerald-400"></div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-200">Computer Science / AI</h4>
+                        <span class="text-[10px] text-brand-textMuted">Systems, Logic, Architecture</span>
+                    </div>
+                </div>
+                <!-- Math & Physics -->
+                <div class="p-4 rounded-lg bg-slate-950 border border-brand-border flex items-center gap-3">
+                    <div class="w-2 h-2 rounded-full bg-blue-400"></div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-200">Physics & Math</h4>
+                        <span class="text-[10px] text-brand-textMuted">Mechanics, Calculus</span>
+                    </div>
+                </div>
+                <!-- Industrial Chemistry -->
+                <div class="p-4 rounded-lg bg-slate-950 border border-brand-border flex items-center gap-3">
+                    <div class="w-2 h-2 rounded-full bg-amber-400"></div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-200">Industrial Processing</h4>
+                        <span class="text-[10px] text-brand-textMuted">Raw Chemistry, Sourcing</span>
+                    </div>
+                </div>
+                <!-- Design & Critical Logic -->
+                <div class="p-4 rounded-lg bg-slate-950 border border-brand-border flex items-center gap-3">
+                    <div class="w-2 h-2 rounded-full bg-indigo-400"></div>
+                    <div>
+                        <h4 class="text-xs font-bold text-slate-200">System Design</h4>
+                        <span class="text-[10px] text-brand-textMuted">Canva, Branding, Flowcharts</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER HUD -->
+    <footer class="border-t border-brand-border bg-slate-950 py-10 mt-20 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <p class="text-sm font-bold tracking-widest text-slate-300 code-font">AFFAN ADIL // MASTER PLAN V2.4</p>
+                <p class="text-xs text-brand-textMuted mt-1">"Discipline and logical calculations outperform short-term motivation."</p>
+            </div>
+            <div class="text-xs text-brand-textMuted code-font text-right">
+                <span>SYSTEM STATUS: COMPILING DATA</span><br>
+                <span>CURRENT YEAR: 2026 // INDIA</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT CONTROLLER -->
+    <script src="script.js"></script>
+</body>
+</html>
